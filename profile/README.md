@@ -15,3 +15,11 @@ Python 入门、图像实验、机器学习组件和设备工具。
 ## 相关方向
 
 [AI 模型与应用](https://github.com/CollectAIRelated) · [Related Book](https://github.com/Related-Book)
+
+## 相关项目
+
+[AboutUnityAssetManagement/UnityPy](https://github.com/AboutUnityAssetManagement/UnityPy)
+
+## 相关专题
+
+[Unity 总目录与通用组件](https://github.com/AboutUnity) · [AI智能体与扩展](https://github.com/AboutAIAgents)
