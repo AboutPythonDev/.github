@@ -18,6 +18,9 @@ Python 入门、图像实验、机器学习组件和设备工具。
 
 ## 相关项目
 
+- [thefuck](https://github.com/AboutPythonDev/thefuck) 根据上一条命令的错误信息提供修正建议。
+
+
 [AboutUnityAssetManagement/UnityPy](https://github.com/AboutUnityAssetManagement/UnityPy)
 
 ## 相关专题
