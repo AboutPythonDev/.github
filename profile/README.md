@@ -2,15 +2,15 @@
 
 Python 入门、图像实验、机器学习组件和设备工具。
 
-[查看全部公开仓库](https://github.com/orgs/AboutPythonPersonal/repositories) · 以下为精选项目，跨组织项目标明来源。
+[查看全部公开仓库](https://github.com/orgs/AboutPythonDev/repositories) · 以下为精选项目，跨组织项目标明来源。
 
 ## 自学入门
 
-[30-Days-Of-Python](https://github.com/AboutPythonPersonal/30-Days-Of-Python) · [the-craft-of-selfteaching](https://github.com/AboutPythonPersonal/the-craft-of-selfteaching)
+[30-Days-Of-Python](https://github.com/AboutPythonDev/30-Days-Of-Python) · [the-craft-of-selfteaching](https://github.com/AboutPythonDev/the-craft-of-selfteaching)
 
 ## 应用实例
 
-[AnimatedDrawings](https://github.com/AboutPythonPersonal/AnimatedDrawings) · [PaintMixing](https://github.com/AboutPythonPersonal/PaintMixing) · [xformers](https://github.com/AboutPythonPersonal/xformers) · [tidevice](https://github.com/AboutPythonPersonal/tidevice)
+[AnimatedDrawings](https://github.com/AboutPythonDev/AnimatedDrawings) · [PaintMixing](https://github.com/AboutPythonDev/PaintMixing) · [xformers](https://github.com/AboutPythonDev/xformers) · [tidevice](https://github.com/AboutPythonDev/tidevice)
 
 ## 相关方向
 
